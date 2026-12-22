@@ -14,7 +14,7 @@ The single place that says where the project stands. Drawn from the build plan (
 ## Status
 
 - **Current stage:** 0
-- **Next step:** 0.1 (files written; awaiting Venkatesh's commit, push and confirm), then 0.2
+- **Next step:** 0.2 (package works; waiting on Venkatesh's own pyproject.toml change and merge), then 0.3
 - **Last updated:** 2026-12-22
 - **Blocked on:** nothing
 
@@ -41,8 +41,8 @@ Two free weeks before semester 2: the heaviest tooling stretch.
 
 **Steps**
 
-- [~] 0.1 Create the public GitHub repo `aircast-ncr`; add these six .md files (CLAUDE, USER, PHASES, STEPS, UI, SUBAGENTS), a README stub, `.gitignore` (with `.env` and `data/`). **Who: AI**
-- [ ] 0.2 Set up the package with uv: `pyproject.toml`, `src/aircast/`, `uv.lock`, Python version pinned. **Who: AI, V makes one change himself**
+- [x] 0.1 Create the public GitHub repo `aircast-ncr`; add these six .md files (CLAUDE, USER, PHASES, STEPS, UI, SUBAGENTS), a README stub, `.gitignore` (with `.env` and `data/`). **Who: AI**
+- [~] 0.2 Set up the package with uv: `pyproject.toml`, `src/aircast/`, `uv.lock`, Python version pinned. **Who: AI, V makes one change himself**
 - [ ] 0.3 Wire up ruff, mypy, pytest and pre-commit with a secret scanner. **Who: AI**
 - [ ] 0.4 Sign up for keys: OpenAQ API key, NASA FIRMS MAP_KEY, Copernicus CDS account, Earth Engine noncommercial project. Put them in `.env`; list the names in `.env.example`. **Who: V** (sign-ups and any terms are his to accept)
 - [ ] 0.5 Install Ubuntu Server on HP laptop 1; SSH in from the MacBook with a key. **Who: V, AI guides**
@@ -257,5 +257,6 @@ A 30-minute Sunday review: what broke, what's next, and update this file.
 
 Newest first. One entry per working session: date (IST), stage and step, what changed (PR link), what's next, anything learned or still unclear.
 
-- 2026-12-22: Stage 0, step 0.1 [~]: README stub, .gitignore (secrets, data, Python, macOS) and .env.example written on branch setup/repo; ignore rules checked in a scratch repo. Next: Venkatesh runs git init, commits, creates the GitHub repo and pushes; then 0.2.
+- 2026-12-22: Stage 0, step 0.2 [~]: pyproject.toml (uv_build, Python 3.12, pytest dev group), src/aircast/__init__.py, smoke test, uv.lock on branch setup/package; uv sync ok, pytest 1 passed. Next: Venkatesh's one pyproject change, merge, then 0.3.
+- 2026-12-22: Stage 0, step 0.1 [x]: public repo aircast-ncr created; README stub, .gitignore and .env.example merged in PR #1. Explained back why .env.example is committed (needed nudge: it documents which settings the code needs). Next: 0.2.
 - 2026-12-22: Repo context files written (CLAUDE.md, USER.md, UI.md, STEPS.md, PHASES.md, SUBAGENTS.md). Next: 0.1.
