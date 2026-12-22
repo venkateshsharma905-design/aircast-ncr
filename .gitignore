@@ -1,0 +1,34 @@
+# --- Secrets: real keys live only in .env (CLAUDE.md section 11) ---
+.env
+.env.*
+!.env.example
+
+# --- Data and model artefacts: never committed (CLAUDE.md section 11) ---
+data/
+mlruns/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# --- Virtual environment (uv creates it; uv.lock is what we commit) ---
+.venv/
+
+# --- Tool caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- macOS ---
+.DS_Store
